@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>App de tareas</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+
+        <div class="header">
+            <h1>Mis tareas</h1>
+            <button id="modoOscuroBtn">🌙</button>
+        </div>
+
+        <div class="input-container">
+
+            <input
+                type="text"
+                id="tareaInput"
+                placeholder="Escribe una tarea"
+            >
+
+            <input
+                type="date"
+                id="fechaInput"
+            >
+
+            <select id="prioridadInput">
+                <option value="Alta">Alta</option>
+                <option value="Media">Media</option>
+                <option value="Baja">Baja</option>
+            </select>
+
+            <button onclick="AgregarTarea()">
+                Agregar
+            </button>
+
+        </div>
+
+        <div class="filtros">
+
+            <button onclick="filtrarTareas('todas')">
+                Todas
+            </button>
+
+            <button onclick="filtrarTareas('completadas')">
+                Completadas
+            </button>
+
+            <button onclick="filtrarTareas('pendientes')">
+                Pendientes  
+            </button>
+
+        </div>
+
+        <ul id="listaTareas"></ul>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
